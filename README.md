@@ -5,5 +5,6 @@ Small side projects from my homelab. They're built for one house, so they aren't
 | Project | What it is |
 |---|---|
 | [kroger-lab](kroger-lab/README.md) | A weekly dinner planner that shuffles recipes against real grocery prices from my local Fred Meyer, checks store stock, prints recipe cards for the fridge and sends the week's groceries to my cart |
+| [ha-utility](ha-utility/README.md) | A Home Assistant report that splits each power and gas bill by appliance, projects the current one, saves a breakdown when it closes and uses the real bills to correct its own estimates |
 
-More to come, starting with a Home Assistant utility report that splits the power and gas bills by circuit.
+More to come.
